@@ -15,7 +15,7 @@ public class Frequencies {
         System.out.println("Enter elements:");
 
         for (int i = 0; i < n; i++) {
-            list.add(sc.nextInt());
+            list.add(sc.nextInt());  
         }
 
         ArrayList<Integer> elements = new ArrayList<>();
